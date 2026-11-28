@@ -221,7 +221,24 @@
    "cat": "Computer science fundamentals (OS, networking)",
    "date": "2026-11-27",
    "parts": 2
+  },
+  {
+   "topic": "Two-Phase Commit (2PC) Protocol",
+   "cat": "Databases and SQL",
+   "date": "2026-11-28",
+   "parts": 2
   }
  ],
- "pending": null
+ "pending": {
+  "topic": "Two-Phase Commit (2PC) Protocol",
+  "title": "Two-Phase Commit (2PC) Protocol",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Part 1: Step-by-step sequence diagram of the Prepare and Commit phases in 2PC, but what occurs when the coordinator crashes mid-transaction?",
+   "Part 2: Analyzing blocking lock vulnerabilities in 2PC and how modern consensus protocols like Raft replace traditional coordinator locks."
+  ],
+  "cat": "Databases and SQL",
+  "ts": 1795883236.2857544
+ }
 }
