@@ -235,16 +235,5 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "DOM Virtualization for Large Lists",
-  "title": "DOM Virtualization for Large Lists",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Diagram how list windowing calculates visible viewport bounds and translateY offsets to render only active visible nodes (Hook: But how do dynamic element heights break this simple math?).",
-   "Explain dynamic height measurement caching, absolute positioning shifts, and overscan buffering for zero-jank scrolling."
-  ],
-  "cat": "Frontend and web performance",
-  "ts": 1795953569.813828
- }
+ "pending": null
 }
