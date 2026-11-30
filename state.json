@@ -241,16 +241,5 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "Retry Automation: Exponential Backoff with Jitter",
-  "title": "Retry Automation: Exponential Backoff with Jitter",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Diagram how naive retry loops synchronize failed requests into catastrophic traffic spikes hitting recovering servers, setting up why randomness is necessary.",
-   "Illustrate Full Jitter vs Equal Jitter algorithms on a timeline diagram and write the mathematical retry formula for fault-tolerant scripts."
-  ],
-  "cat": "Automation and scripting",
-  "ts": 1795988732.9820654
- }
+ "pending": null
 }
