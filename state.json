@@ -245,7 +245,24 @@
    "cat": "Built-in",
    "date": "2026-11-30",
    "parts": 1
+  },
+  {
+   "topic": "CORS & The Preflight OPTIONS Request",
+   "cat": "Security basics for developers",
+   "date": "2026-12-01",
+   "parts": 2
   }
  ],
- "pending": null
+ "pending": {
+  "topic": "CORS & The Preflight OPTIONS Request",
+  "title": "CORS & The Preflight OPTIONS Request",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Visualizing the browser Same-Origin Policy boundary, why server-to-server tools bypass it, and the exact criteria that trigger a preflight OPTIONS check—but what actually happens during that preflight handshake?",
+   "Tracing the OPTIONS preflight request/response cycle, the danger of wildcard origins with credentials, and how to configure safe production CORS headers."
+  ],
+  "cat": "Security basics for developers",
+  "ts": 1796098795.5706136
+ }
 }
