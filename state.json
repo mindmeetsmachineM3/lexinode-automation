@@ -259,16 +259,5 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "Transactional Outbox Pattern",
-  "title": "Transactional Outbox Pattern",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "We diagram the dual-write problem where DB saves succeed but Kafka fails, introducing the Outbox table inside the same local DB transaction—but who reads this table?",
-   "We illustrate how a Change Data Capture (CDC) tool or polling worker reads the Outbox table and reliably publishes events to Kafka with at-least-once delivery."
-  ],
-  "cat": "Backend and APIs",
-  "ts": 1796187668.6088722
- }
+ "pending": null
 }
