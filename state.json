@@ -257,6 +257,12 @@
    "cat": "Backend and APIs",
    "date": "2026-12-02",
    "parts": 2
+  },
+  {
+   "topic": "Null Object Pattern vs Defensive Nil Checks",
+   "cat": "Coding tips and clean code",
+   "date": "2026-12-03",
+   "parts": 1
   }
  ],
  "pending": null
