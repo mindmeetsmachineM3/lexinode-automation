@@ -263,6 +263,12 @@
    "cat": "Coding tips and clean code",
    "date": "2026-12-03",
    "parts": 1
+  },
+  {
+   "topic": "MCP (Model Context Protocol) in simple words",
+   "cat": "Built-in",
+   "date": "2026-12-03",
+   "parts": 1
   }
  ],
  "pending": null
