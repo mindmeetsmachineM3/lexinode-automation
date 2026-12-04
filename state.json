@@ -275,7 +275,24 @@
    "cat": "Built-in",
    "date": "2026-12-03",
    "parts": 1
+  },
+  {
+   "topic": "Find Median from Data Stream",
+   "cat": "DSA and problem solving",
+   "date": "2026-12-04",
+   "parts": 2
   }
  ],
- "pending": null
+ "pending": {
+  "topic": "Find Median from Data Stream",
+  "title": "Find Median from Data Stream",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Understand why continuous sorting fails for large data streams and how dividing data into a Max-Heap and Min-Heap keeps the median at the top, but how do we keep these heaps balanced?",
+   "Visualize the insertion and heap-rebalancing algorithm step-by-step to achieve O(log N) inserts and O(1) median reads."
+  ],
+  "cat": "DSA and problem solving",
+  "ts": 1796357538.3594258
+ }
 }
