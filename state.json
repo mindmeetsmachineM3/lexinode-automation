@@ -287,7 +287,24 @@
    "cat": "System design",
    "date": "2026-12-04",
    "parts": 2
+  },
+  {
+   "topic": "RLHF vs DPO Alignment",
+   "cat": "AI and LLMs",
+   "date": "2026-12-05",
+   "parts": 2
   }
  ],
- "pending": null
+ "pending": {
+  "topic": "RLHF vs DPO Alignment",
+  "title": "RLHF vs DPO Alignment",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Part 1: Break down the 3-stage RLHF pipeline (SFT, Reward Model, PPO) and why policy gradient training is notoriously complex and unstable—stay tuned to see how DPO bypasses the reward model entirely.",
+   "Part 2: Diagram how DPO mathematically converts preference optimization into a simple binary cross-entropy loss directly on the LLM policy, halving compute requirements."
+  ],
+  "cat": "AI and LLMs",
+  "ts": 1796488838.732447
+ }
 }
