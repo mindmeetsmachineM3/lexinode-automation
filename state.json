@@ -289,16 +289,5 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "Consistent Hashing in Distributed Systems",
-  "title": "Consistent Hashing in Distributed Systems",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "We explain how the hash ring concept avoids the re-hashing nightmare of traditional modulo hashing during server scaling—part 2 reveals how to solve data skew with virtual nodes!",
-   "We diagram virtual nodes on the hash ring to demonstrate uniform load distribution and seamless node failure recovery."
-  ],
-  "cat": "System design",
-  "ts": 1796420849.3218644
- }
+ "pending": null
 }
