@@ -293,7 +293,24 @@
    "cat": "AI and LLMs",
    "date": "2026-12-05",
    "parts": 2
+  },
+  {
+   "topic": "Git Reset Modes: Soft vs Mixed vs Hard",
+   "cat": "Git and developer workflow",
+   "date": "2026-12-06",
+   "parts": 2
   }
  ],
- "pending": null
+ "pending": {
+  "topic": "Git Reset Modes: Soft vs Mixed vs Hard",
+  "title": "Git Reset Modes: Soft vs Mixed vs Hard",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Diagramming the 3 Git trees (HEAD pointer, Staging Index, and Working Directory) to show how --soft and --mixed safely shift commit pointers, but what happens when you need nuclear --hard?",
+   "Visualizing --hard reset file destruction and how Git's Reflog acts as a safety net to recover lost commits before garbage collection clears them."
+  ],
+  "cat": "Git and developer workflow",
+  "ts": 1796558322.2846036
+ }
 }
