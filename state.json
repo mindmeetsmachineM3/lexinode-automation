@@ -299,6 +299,12 @@
    "cat": "Git and developer workflow",
    "date": "2026-12-06",
    "parts": 2
+  },
+  {
+   "topic": "Docker Multi-Stage Builds",
+   "cat": "DevOps, cloud and Docker",
+   "date": "2026-12-06",
+   "parts": 1
   }
  ],
  "pending": null
