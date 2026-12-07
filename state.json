@@ -313,16 +313,5 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "Page Fault Resolution Mechanics",
-  "title": "Page Fault Resolution Mechanics",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Part 1: Trace how the MMU attempts Virtual Address translation, fails, triggers a CPU hardware trap, and context switches—stay tuned for how the OS kernel fetches the frame!",
-   "Part 2: Diagram kernel interrupt handling, fetching the page from swap space into RAM, updating the Page Table, and re-executing the faulting instruction seamlessly."
-  ],
-  "cat": "Computer science fundamentals (OS, networking)",
-  "ts": 1796648946.2210286
- }
+ "pending": null
 }
