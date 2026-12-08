@@ -2,6 +2,7 @@ name: LexiNode explainer Reel
 
 # Posts one animated explainer Reel per run, 3 runs a day (IST):
 #   morning 08:37, afternoon 13:07, evening 19:10
+# MANUAL: Actions > this workflow > Run workflow posts ONE more Reel right now (optionally with your own "topic").
 on:
   schedule:
     - cron: "7 3 * * *"
@@ -14,9 +15,9 @@ on:
         required: false
         default: ""
       dry_run:
-        description: "Make the video but do NOT post it (use this for the first test)"
+        description: "Tick = make the video but do NOT post it (only for a test). Untouched = it POSTS now."
         type: boolean
-        default: true
+        default: false
       diagnose:
         description: "Only check the Instagram token and publish quota"
         type: boolean
@@ -53,6 +54,7 @@ jobs:
       GEMINI_TTS_STYLE: ${{ vars.GEMINI_TTS_STYLE }}
       EXPLAIN_SPEED: ${{ vars.EXPLAIN_SPEED }}
       SERIES_SHARE: ${{ vars.SERIES_SHARE }}
+      FIRST_COMMENT: ${{ vars.FIRST_COMMENT }}
     steps:
       - uses: actions/checkout@v4
 
@@ -71,8 +73,11 @@ jobs:
       - name: Install ffmpeg and fonts
         if: ${{ !inputs.diagnose }}
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core
+          for i in 1 2 3; do
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core && break
+            echo "apt attempt $i failed, retrying"; sleep 15
+          done
+          command -v ffmpeg >/dev/null || { echo "ffmpeg could not be installed"; exit 1; }
 
       - name: Make and post the Reel
         if: ${{ !inputs.diagnose }}
