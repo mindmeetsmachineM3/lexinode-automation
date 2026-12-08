@@ -319,16 +319,5 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "Database Transaction Isolation Levels",
-  "title": "Database Transaction Isolation Levels",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Part 1: Diagram how dirty reads occur and how Read Committed stops them using short-lived read locks, but stay tuned to see how non-repeatable reads still break account balances in Part 2!",
-   "Part 2: Diagram MVCC multi-version snapshots for Repeatable Read and predicate range locks for Serializable to eliminate phantom reads permanently."
-  ],
-  "cat": "Databases and SQL",
-  "ts": 1796699768.3586798
- }
+ "pending": null
 }
