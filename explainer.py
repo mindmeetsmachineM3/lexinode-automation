@@ -31,7 +31,7 @@ try:
 except Exception:
     pass
 
-VERSION = "lexinode v1 (light theme, Hinglish voice, interview-question hook, animated diagrams)"
+VERSION = "lexinode v2 (light theme, Hinglish voice, interview-question hook, animated diagrams, follow-focused outro)"
 BASE = Path(__file__).parent
 OUT_DIR = BASE / "output"
 HANDLE = (os.getenv("IG_HANDLE") or "lexinode.ai").lstrip("@")
@@ -77,10 +77,16 @@ TOPIC: {topic}
 FORMAT of the video (75-95 seconds, vertical, light theme, animated diagrams, voice-over in natural Hinglish):
  scene 1 = the interview-question hook, e.g. "Agar interviewer aapse puche: caching kya hai aur ye database performance kaise improve karti hai?"
  then: the problem -> the core idea -> how it works step by step -> numbers/comparison -> a tiny real code or config example (only if it fits)
- -> the trade-off / common mistake -> the one-line answer to say in the interview -> recap -> outro (save / comment / follow).
+ -> the trade-off / common mistake -> the one-line answer to say in the interview -> recap -> outro (a clear reason to follow, then comment / save).
 Use 14-17 scenes and keep the TOTAL voice-over under 190 words (about 80 seconds), unless the SERIES block above gives different limits. Short and punchy beats long. Open a loop early ("last me ek galti batata hoon jo bahut log karte hain") and pay it off near the end.
 Never spend a whole scene only on a teaser or filler (no "Open Loop" / "Preview" / "Revealed at end" cards): say the teaser sentence inside a scene that already explains something, or reuse the previous scene's visual with a new focus. Every scene must teach one concrete fact.
 The caption must not mention the video length or the words "reel" / "post".
+
+FOLLOW RULES (this page gets many views but very few followers, so the ending must give a REAL reason to follow):
+ - The LAST scene is the outro. Its "say" = 2 short sentences, 14-26 words: (1) a SPECIFIC reason to follow, naming the next video ("Agla video: <next topic in simple words>", or the next part of a series), then (2) a direct ask such as "Page ko follow karo, taaki miss na ho."  Do NOT read the @handle aloud.
+ - The outro visual MUST also have "next" (3-8 words: the title of the next video; for a series part it is "Part N: ...") and "promise" (4-9 words, what a follower gets, e.g. "Roz ek interview question, Hinglish me").
+ - Top-level field "next_topic" = the exact topic (max 8 words) of the next standalone video you promise; it must be a related topic you would genuinely explain next (empty string if this is not the end of a series).
+ - Somewhere around 65-70% of the video (inside a normal teaching scene, never the outro) the voice-over may carry ONE short natural nudge such as "Agar ye useful lag raha hai, follow kar lo, aisa roz aata hai." Only once. Never beg, never promise anything we do not do (no giveaways, PDFs, DMs, free courses).
 
 LANGUAGE RULES
  - "say" = the voice-over sentence (8-22 words), friendly Hinglish like a senior dev talking to a junior: Hindi grammar + English tech terms.
@@ -99,7 +105,7 @@ VISUAL TYPES (field "visual"; pick the one that explains the scene best; vary th
  {{"type":"bars","bars":[{{"label":"Database","value":100,"text":"~10 ms"}},{{"label":"Cache","value":8,"text":"~1 ms"}}],"big":"10x","caption":"faster reads (typical)"}}
  {{"type":"code","lang":"python","lines":["def get_user(id):","    user = cache.get(id)","    ..."],"highlight":[1]}}      (highlight = 0-based line numbers; max 9 lines, max 38 chars per line, must be valid and correct)
  {{"type":"recap","pairs":[["Cache","fast reads"],["TTL","expiry"],["Invalidation","hardest part"]]}}                 (2-4 pairs)
- {{"type":"outro","ask":"<a short question for comments about this topic, <=14 words>"}}                              (last scene only)
+ {{"type":"outro","ask":"<a short question for comments about this topic, <=14 words>","next":"<title of the next video>","promise":"<what a follower gets, 4-9 words>"}}   (last scene only)
 Consecutive scenes may reuse the SAME diagram with a different "focus" (the diagram stays, the highlight moves): copy the visual exactly and change only focus.
 "section" = index (0-3) of the section this scene belongs to. "sections" = 3-4 names, uppercase, max 12 chars each (e.g. {sections}).
 
@@ -108,7 +114,7 @@ Return ONLY this JSON:
  "sections":["PROBLEM","IDEA","HOW IT WORKS","TRADE-OFFS"],
  "scenes":[{{"say":"...","sub":"...","head":"...","section":0,"visual":{{...}}}}],
  "caption":"<Roman Hinglish Instagram caption, 4-6 short lines, first line is a hook question, no hashtags, max 480 chars>",
- "comment_q":"<one question for the comments, Roman Hinglish>",
+ "comment_q":"<one question for the comments, Roman Hinglish>","next_topic":"<the next video's exact topic, max 8 words, or empty during a series>",
  "hashtags":["#<very specific to THIS topic>","...6-8 tags, lowercase, no spaces"]}}
 
 HASHTAGS = LOW-COMPETITION only. Instagram shows a small post to the few people who follow/search a small tag, so a tag with thousands to a few lakh posts works; a tag with crores of posts buries the Reel.
@@ -150,11 +156,12 @@ SAMPLE = {
          "visual": {"type": "stack", "layers": ["Cache hit", "TTL expires", "Invalidate on write", "Fresh data"], "tags": ["fast", "auto", "manual", "correct"], "focus": 2}},
         {"say": "Yaad rakhna, ye teen cheezein.", "sub": "Yaad rakhna: ye teen cheezein.", "head": "Quick **recap**", "section": 3,
          "visual": {"type": "recap", "pairs": [["Cache", "fast reads"], ["TTL", "auto expiry"], ["Invalidation", "keeps it fresh"]]}},
-        {"say": "Save karo, comment karo, aur follow karo.", "sub": "Save karo, comment karo, aur follow karo.", "head": "Roz **tech** simple bhasha me", "section": 3,
-         "visual": {"type": "outro", "ask": "Which cache do you use: Redis or Memcached?"}},
+        {"say": "Agla video: Redis kab use na karein. Page ko follow karo, taaki miss na ho.", "sub": "Agla video: Redis kab use na karein. Page ko follow karo, taaki miss na ho.",
+         "head": "Roz **tech** simple bhasha me", "section": 3,
+         "visual": {"type": "outro", "ask": "Which cache do you use: Redis or Memcached?", "next": "Redis: kab use na karein", "promise": "Roz ek interview question, Hinglish me"}},
     ],
     "caption": "Interview me caching pucha jaye to kya bologe?\nCache = data ko RAM me rakhna, taaki database par load kam ho.\nHit = fast answer, miss = database se lao.\nStale data se bachne ke liye TTL aur invalidation use karo.",
-    "comment_q": "Aap Redis use karte ho ya Memcached?", "hashtags": ["#systemdesign", "#caching", "#backend", "#coding", "#softwareengineer", "#interviewprep", "#techreels"],
+    "comment_q": "Aap Redis use karte ho ya Memcached?", "next_topic": "Redis: kab use na karein", "hashtags": ["#systemdesign", "#caching", "#backend", "#coding", "#softwareengineer", "#interviewprep", "#techreels"],
 }
 
 # ------------------------------------------------------------------ look
@@ -533,33 +540,59 @@ def v_recap(d, v, t, persist, S):
 
 
 def v_outro(d, v, t, persist, S):
-    a, dy = reveal(t, 0, persist, start=0.0, dur=0.4)
-    y = VY0 + 10 + dy
-    d.ellipse((290, y, 430, y + 140), fill=mix(ACC, a))
-    text_c(d, 360, y + 38, BRAND_MARK, font("black", 60), mix((255, 255, 255), a))
-    text_c(d, 360, y + 170, BRAND, font("black", 34), mix(INK, a))
-    text_c(d, 360, y + 218, f"@{HANDLE}", font("semi", 26), mix(ACC, a))
+    """Follow-focused end card: brand row, a BIG pulsing FOLLOW button, what a follower gets, what comes next, the comment question."""
+    a0, dy0 = reveal(t, 0, persist, start=0.0, dur=0.4)
+    y = VY0 + 4 + dy0
+    d.ellipse((60, y, 148, y + 88), fill=mix(ACC, a0))
+    text_c(d, 104, y + 24, BRAND_MARK, font("black", 36), mix((255, 255, 255), a0))
+    d.text((170, y + 6), BRAND, font=font("black", 34), fill=mix(INK, a0))
+    d.text((170, y + 50), f"@{HANDLE}", font=font("semi", 26), fill=mix(ACC, a0))
+    # the big follow button
+    a1, dy1 = reveal(t, 1, persist, step=0.3, start=0.0, dur=0.45)
+    by = y + 120 + dy1
+    ph = (t * 1.1) % 1.0
+    if a1 > 0.9:
+        g = int(8 + 22 * ph)
+        d.rounded_rectangle((60 - g, by - g, 660 + g, by + 104 + g), 52 + g, outline=mix(ACC, 0.45 * (1 - ph)), width=4)
+    pad = int(4 * abs(math.sin(t * 3.4))) if a1 > 0.9 else 0
+    d.rounded_rectangle((60 - pad, by - pad, 660 + pad, by + 104 + pad), 52 + pad, fill=mix(ACC, a1))
+    fb = font("black", 50)
+    lab = "FOLLOW"
+    wl = tw(d, lab, fb)
+    cx0 = 360 - (wl + 64) / 2
+    d.ellipse((cx0, by + 26, cx0 + 52, by + 78), fill=mix((255, 255, 255), a1))
+    d.line((cx0 + 26, by + 38, cx0 + 26, by + 66), fill=mix(ACC, a1), width=6)
+    d.line((cx0 + 12, by + 52, cx0 + 40, by + 52), fill=mix(ACC, a1), width=6)
+    d.text((cx0 + 64, by + 20), lab, font=fb, fill=mix((255, 255, 255), a1))
+    # what a follower gets
+    a2, dy2 = reveal(t, 2, persist, step=0.3, start=0.0, dur=0.45)
+    prom = str(v.get("promise") or "Roz ek interview question, Hinglish me")
+    f2, l2 = fit_lines(d, prom, "semi", 28, 600, 1, 20)
+    cy = by + 104 + 26 + dy2
+    text_c(d, 360, cy, l2[0] if l2 else prom, f2, mix(INK, a2))
+    cy += 50
     nxt = str(v.get("next", "")).strip()
     if nxt:
-        fn_, ln_ = fit_lines(d, "NEXT > " + nxt, "monob", 19, 600, 1, 13)
-        d.rounded_rectangle((360 - tw(d, ln_[0], fn_) / 2 - 16, y + 252, 360 + tw(d, ln_[0], fn_) / 2 + 16, y + 284), 16, fill=mix(tint(ACC, 0.12), a))
-        text_c(d, 360, y + 257, ln_[0], fn_, mix(ACC, a))
+        fn_, ln_ = fit_lines(d, "NEXT > " + nxt, "monob", 20, 590, 1, 13)
+        wd = tw(d, ln_[0], fn_)
+        d.rounded_rectangle((360 - wd / 2 - 18, cy, 360 + wd / 2 + 18, cy + 38), 19, fill=mix(tint(ACC, 0.12), a2))
+        text_c(d, 360, cy + 7, ln_[0], fn_, mix(ACC, a2))
+        cy += 58
     ask = str(v.get("ask", ""))
     if ask:
-        a2, dy2 = reveal(t, 1, persist, step=0.5)
-        f, ls = fit_lines(d, ask, "bold", 30, 540, 3, 22)
-        bh = len(ls) * int(f.size * 1.35) + 64
-        y2 = y + (304 if nxt else 290) + dy2
-        rrect(d, (60, y2, 660, y2 + bh), 20, fill=mix(SOFT, a2), outline=mix(LINE, a2), width=2)
-        d.text((84, y2 + 14), "COMMENT BELOW", font=font("monob", 17), fill=mix(ACC, a2))
-        for j, s in enumerate(ls):
-            d.text((84, y2 + 42 + j * int(f.size * 1.35)), s, font=f, fill=mix(INK, a2))
-    a3, _ = reveal(t, 2, persist, step=0.5)
-    x = 360 - 270
-    for k, s in enumerate(("SAVE", "SHARE", "FOLLOW")):
-        bx0 = 90 + k * 190
-        d.rounded_rectangle((bx0, VY1 - 62, bx0 + 170, VY1 - 12), 25, fill=mix(ACC if k == 2 else INK, a3))
-        text_c(d, bx0 + 85, VY1 - 52, s, font("bold", 24), mix((255, 255, 255), a3))
+        a3, dy3 = reveal(t, 3, persist, step=0.3, start=0.0, dur=0.45)
+        f, ls = fit_lines(d, ask, "bold", 26, 540, 2, 20)
+        bh = len(ls) * int(f.size * 1.35) + 56
+        y3 = cy + 6 + dy3
+        rrect(d, (60, y3, 660, y3 + bh), 20, fill=mix(SOFT, a3), outline=mix(LINE, a3), width=2)
+        d.text((84, y3 + 12), "COMMENT BELOW", font=font("monob", 16), fill=mix(ACC, a3))
+        for j, s_ in enumerate(ls):
+            d.text((84, y3 + 38 + j * int(f.size * 1.35)), s_, font=f, fill=mix(INK, a3))
+    a4, _ = reveal(t, 4, persist, step=0.3, start=0.0, dur=0.45)
+    for k, s_ in enumerate(("SAVE", "SHARE")):
+        bx0 = 120 + k * 250
+        d.rounded_rectangle((bx0, VY1 - 50, bx0 + 220, VY1 - 6), 22, fill=mix(INK, a4))
+        text_c(d, bx0 + 110, VY1 - 42, s_, font("bold", 22), mix((255, 255, 255), a4))
 
 
 VIS = {"question": v_question, "flow": v_flow, "compare": v_compare, "stack": v_stack, "cards": v_cards,
@@ -632,6 +665,17 @@ def draw_frame(spec, idx, t, gt, total, persist):
     fn = VIS.get(v.get("type"))
     if fn:
         fn(d, v, t, persist, sc)
+    # one soft follow nudge around 60% of the video (never on the outro)
+    tot_ = max(total, 0.1)
+    if idx < n - 1 and v.get("type") != "outro" and 0.60 * tot_ <= gt <= 0.60 * tot_ + 3.6:
+        k_ = gt - 0.60 * tot_
+        al = min(ease(k_ / 0.35), ease((3.6 - k_) / 0.35))
+        txt = f"+ FOLLOW @{HANDLE}  |  roz 1 interview question"
+        fn_ = font("bold", 21)
+        wd = tw(d, txt, fn_) + 44
+        x0 = W / 2 - wd / 2 + (1 - ease(k_ / 0.35)) * 40
+        d.rounded_rectangle((x0, 984, x0 + wd, 1030), 23, fill=mix(ACC, al))
+        d.text((x0 + 22, 995), txt, font=fn_, fill=mix((255, 255, 255), al))
     # subtitles (bold, black on white, lower third)
     sub = str(sc.get("sub", "")).strip()
     if sub:
@@ -661,7 +705,7 @@ STATE_FILE = BASE / "state.json"
 CATEGORIES = ["System design", "DSA and problem solving", "Backend and APIs", "Databases and SQL", "AI and LLMs",
               "Automation and scripting", "DevOps, cloud and Docker", "Coding tips and clean code", "Security basics for developers",
               "Frontend and web performance", "Computer science fundamentals (OS, networking)", "Git and developer workflow"]
-SERIES_SHARE = float(os.getenv("SERIES_SHARE") or 0.5)      # chance that a big topic is made as a 2-3 part series
+SERIES_SHARE = float(os.getenv("SERIES_SHARE") or 0.65)      # chance that a big topic is made as a 2-3 part series
 
 PLAN_PROMPT = """You plan Instagram Reels for LexiNode.ai (software interview and engineering explainers for Indian students and developers).
 Category for the next video: {cat}
@@ -722,6 +766,11 @@ def plan_next(state):
             return pend["topic"], {"k": pend["next"], "n": pend["n"], "title": pend["title"], "outline": pend["outline"]}, pend.get("cat", "")
         state["pending"] = None                     # old series: drop it
     used_topics = [u["topic"] for u in state["used"]]
+    promised = str(state.get("promised") or "").strip()
+    if promised:
+        state["promised"] = ""
+        if not too_similar(promised, used_topics):
+            return promised, None, "Promised in the last video"
     cat = pick_category(state)
     ideas = []
     try:
@@ -821,7 +870,17 @@ def validate(spec, max_words=215, strict=True):
     last = out[-1]
     if last["visual"]["type"] != "outro":
         raise ValueError("last scene is not the outro")
+    if strict and not re.search(r"follow|फॉलो", last["say"], re.I):
+        raise ValueError("the outro voice-over must give a reason to follow (name the next video) and ask the viewer to follow the page")
     spec["scenes"] = [out[0]] + mids + [last]
+    lv = last["visual"]
+    nt = str(spec.get("next_topic") or "").strip()[:70]
+    if not str(lv.get("next") or "").strip() and nt:
+        lv["next"] = nt
+    if not str(lv.get("promise") or "").strip():
+        lv["promise"] = "Roz ek interview question, Hinglish me"
+    lv["promise"] = str(lv["promise"])[:60]
+    spec["next_topic"] = nt
     spec.setdefault("sections", ["PROBLEM", "IDEA", "HOW IT WORKS", "TRADE-OFFS"])
     spec["title"] = str(spec.get("title") or "Explained")[:40]
     spec["hashtags"] = [h if h.startswith("#") else "#" + h for h in spec.get("hashtags", []) if isinstance(h, str)][:10]
@@ -831,7 +890,7 @@ def validate(spec, max_words=215, strict=True):
 def gen_spec(topic, recent, part=None):
     import core as M
     series = series_block(part)
-    prompt = PROMPT.format(topic=topic, series=series, sections=SECTION_HINT, recent="; ".join(r[:60] for r in recent[:15]) or "none")
+    prompt = PROMPT.format(topic=topic, series=series, sections=SECTION_HINT, recent="; ".join(r[:60] for r in recent[:15]) or "none", handle=HANDLE)
     limit = 175 if (part and part["n"] > 1) else 215
     fb = ""
     last = None
@@ -1139,13 +1198,19 @@ def build_caption(spec):
     cap = str(spec.get("caption", "")).strip()
     cq = str(spec.get("comment_q") or "").strip()
     pt = spec.get("part")
-    if pt:
-        cap = f"(Part {pt[0]}/{pt[1]}) " + cap
-    parts = [cap]
+    nt = str(spec.get("next_topic") or "").strip()
+    lines = [x for x in cap.split("\n") if x.strip()]
+    if pt and lines:
+        lines[0] = f"(Part {pt[0]}/{pt[1]}) " + lines[0]
+    # the follow reason sits right under the hook line, inside the part of the caption Instagram shows before "more"
+    follow = f"👉 Follow @{HANDLE}: roz ek interview question, simple Hinglish me."
+    if pt and pt[0] < pt[1]:
+        follow = f"👉 Part {pt[0] + 1} aa raha hai. Follow @{HANDLE}, taaki miss na ho."
+    elif nt:
+        follow = f"👉 Agla video: {nt}. Follow @{HANDLE}, taaki miss na ho."
+    parts = [lines[0] if lines else "", follow, "\n".join(lines[1:])]
     if cq:
         parts.append(f"{cq} Comment down below 👇")
-    if pt and pt[0] < pt[1]:
-        parts.append(f"Part {pt[0] + 1} aa raha hai 👀 Follow karo taaki miss na ho.")
     parts.append("Save karo interview se pehle 🔖 Share karo apne dev dost ko 🤝")
     parts.append(f"Follow @{HANDLE} for daily coding, system design, AI & automation.")
     tags = [t.lower() for t in (spec.get("hashtags") or []) if isinstance(t, str)]
@@ -1211,6 +1276,11 @@ def main():
     M.first_comment(mid, str(spec.get("comment_q") or ""))     # question under our own post (never fails the run)
     if not args.topic:
         record_posted(state, topic, part, cat)
+        nt = str(spec.get("next_topic") or "").strip()
+        if part and part["k"] < part["n"]:
+            state["promised"] = ""                              # a series continues by itself (the next part)
+        elif nt:
+            state["promised"] = nt                              # the outro named it, so the next video really is about it
         save_state(state)
 
 
