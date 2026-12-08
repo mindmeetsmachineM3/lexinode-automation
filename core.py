@@ -198,7 +198,7 @@ def refresh_token():
 # 1) first_comment(): a question under every new post.  2) reply_comments(): short replies to new comments (python core.py --reply-comments).
 # Needs the token permission 'instagram_business_manage_comments' (the post itself still works without it).
 REPLIED_FILE = Path(os.getenv("REPLIED_FILE") or "replied.json")
-FIRST_COMMENTS = ["{q} 👇 Jawab comment mein likho, main sabko reply karunga!", "{q} Apna answer neeche likho 👇 Best answers ko pin karunga!"]
+FIRST_COMMENTS = ["{q} 👇 Jawab comment mein likho!\nAgla video miss na ho: page ko follow karo 🔔", "{q} Apna answer neeche likho 👇 Best answers ko pin karunga!\nRoz ek naya interview question: follow karo 🔔"]
 SPAM_RX = re.compile(r"https?://|www\.|\.com\b|\bdm\s*me\b|follow\s*back|f4f|l4l|promo|collab|giveaway|whatsapp|telegram|crypto|\binvest|\bloan\b|sub4sub|check\s*my|my\s*page", re.I)
 BLOCK_RX = re.compile(r"\bmadarchod\b|\bbhenchod\b|chutiya|\bbc\b|\bmc\b|gaand|randi|politic|religion|\bmodi\b|\bcongress\b|\bbjp\b", re.I)
 EMOJI_REPLIES = ["🔥🙌", "Thanks yaar! 🙌", "🚀 Shukriya!"]
@@ -236,6 +236,7 @@ Comment: {comment}
 Rules:
 - Same style as the comment: Hinglish in Roman letters (or English if they wrote English). Max 22 words. At most one emoji. No hashtags, no links, no @mentions.
 - Sound human and specific to what they said; when it fits, end with a tiny follow-up question.
+- If the comment is praise or says the video helped or was useful, you may end with a short invitation to follow instead of a question (for example "Aise roz aate hain, follow kar lo 🙌"). Do that only then, never for questions or doubts.
 - Do not promise anything (no giveaways, collabs, DMs, "I will make a video"). Do not argue. Do not add new facts you are not sure about.
 - If the comment is abusive, spam, an ad, a fight about religion, caste, politics or other communities, or asks for personal information: set skip=true.
 Return ONLY JSON: {{"skip": false, "reply": "..."}}"""
