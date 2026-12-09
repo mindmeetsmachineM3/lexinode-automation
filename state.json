@@ -323,8 +323,14 @@
    "cat": "Frontend and web performance",
    "date": "2026-12-08",
    "parts": 2
+  },
+  {
+   "topic": "Debouncing vs Throttling in JavaScript",
+   "cat": "Promised in the last video",
+   "date": "2026-12-09",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Debouncing vs Throttling in JavaScript"
+ "promised": "Event Loop in JavaScript"
 }
