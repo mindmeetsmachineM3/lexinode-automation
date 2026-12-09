@@ -325,17 +325,6 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "JS Event Loop: Microtasks vs Macrotasks",
-  "title": "JS Event Loop: Microtasks vs Macrotasks",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Step-by-step call stack execution tracing Microtask vs Macrotask queues to explain execution order, teasing why your render step gets blocked.",
-   "Diagramming where requestAnimationFrame and browser paint steps occur, demonstrating how unconstrained microtask loops freeze the browser UI."
-  ],
-  "cat": "Frontend and web performance",
-  "ts": 1796759519.2533028
- },
- "promised": ""
+ "pending": null,
+ "promised": "Debouncing vs Throttling in JavaScript"
 }
