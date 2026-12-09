@@ -329,8 +329,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-09",
    "parts": 1
+  },
+  {
+   "topic": "Event Loop in JavaScript",
+   "cat": "Promised in the last video",
+   "date": "2026-12-09",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Event Loop in JavaScript"
+ "promised": "JavaScript Closures and Memory Leaks"
 }
