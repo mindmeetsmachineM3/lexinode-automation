@@ -341,8 +341,25 @@
    "cat": "Promised in the last video",
    "date": "2026-12-10",
    "parts": 1
+  },
+  {
+   "topic": "Automated Web Scraping Proxy Rotation",
+   "cat": "Automation and scripting",
+   "date": "2026-12-10",
+   "parts": 2
   }
  ],
- "pending": null,
- "promised": "Event Loop and Microtasks in JavaScript"
+ "pending": {
+  "topic": "Automated Web Scraping Proxy Rotation",
+  "title": "Automated Web Scraping Proxy Rotation",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Trace request routing through rotating proxy pools and header randomization, ending with the challenge of detecting block pages vs real content.",
+   "Detail dynamic backoff algorithms, proxy health checks, and browser context pooling for JavaScript-rendered sites."
+  ],
+  "cat": "Automation and scripting",
+  "ts": 1796925981.469006
+ },
+ "promised": ""
 }
