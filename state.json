@@ -353,8 +353,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-11",
    "parts": 1
+  },
+  {
+   "topic": "Circuit Breaker Pattern in Microservices",
+   "cat": "Promised in the last video",
+   "date": "2026-12-11",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Circuit Breaker Pattern in Microservices"
+ "promised": "API Gateway Pattern in Microservices"
 }
