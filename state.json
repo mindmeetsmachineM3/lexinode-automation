@@ -349,17 +349,6 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "Automated Web Scraping Proxy Rotation",
-  "title": "Automated Web Scraping Proxy Rotation",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Trace request routing through rotating proxy pools and header randomization, ending with the challenge of detecting block pages vs real content.",
-   "Detail dynamic backoff algorithms, proxy health checks, and browser context pooling for JavaScript-rendered sites."
-  ],
-  "cat": "Automation and scripting",
-  "ts": 1796925981.469006
- },
- "promised": ""
+ "pending": null,
+ "promised": "Distributed API Rate Limiting"
 }
