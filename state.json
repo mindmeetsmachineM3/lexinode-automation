@@ -371,8 +371,14 @@
    "cat": "Security basics for developers",
    "date": "2026-12-12",
    "parts": 2
+  },
+  {
+   "topic": "JWT vs Session Authentication",
+   "cat": "Promised in the last video",
+   "date": "2026-12-12",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "JWT vs Session Authentication"
+ "promised": "Refresh Token Rotation Strategy"
 }
