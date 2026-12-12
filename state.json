@@ -365,8 +365,25 @@
    "cat": "Promised in the last video",
    "date": "2026-12-12",
    "parts": 1
+  },
+  {
+   "topic": "Password Hashing: Salt and Cost Factors in Bcrypt",
+   "cat": "Security basics for developers",
+   "date": "2026-12-12",
+   "parts": 2
   }
  ],
- "pending": null,
- "promised": "Circuit Breaker Pattern in Microservices"
+ "pending": {
+  "topic": "Password Hashing: Salt and Cost Factors in Bcrypt",
+  "title": "Password Hashing: Salt and Cost Factors in Bcrypt",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Part 1: Why fast hashes like SHA-256 make GPU cracking trivial and how rainbow tables reverse unsalted hashes—see what stops this next!",
+   "Part 2: Visualizing how cryptographic salt breaks precomputed tables and how Bcrypt's work factor intentionally slows down brute force."
+  ],
+  "cat": "Security basics for developers",
+  "ts": 1797058258.214178
+ },
+ "promised": ""
 }
