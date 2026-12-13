@@ -383,8 +383,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-13",
    "parts": 1
+  },
+  {
+   "topic": "Session Hijacking vs CSRF Attacks",
+   "cat": "Promised in the last video",
+   "date": "2026-12-13",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Session Hijacking vs CSRF Attacks"
+ "promised": "SQL Injection vs NoSQL Injection"
 }
