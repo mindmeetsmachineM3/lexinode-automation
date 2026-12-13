@@ -377,8 +377,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-12",
    "parts": 1
+  },
+  {
+   "topic": "Refresh Token Rotation Strategy",
+   "cat": "Promised in the last video",
+   "date": "2026-12-13",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Refresh Token Rotation Strategy"
+ "promised": "Session Hijacking vs CSRF Attacks"
 }
