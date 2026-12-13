@@ -389,8 +389,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-13",
    "parts": 1
+  },
+  {
+   "topic": "SQL Injection vs NoSQL Injection",
+   "cat": "Promised in the last video",
+   "date": "2026-12-13",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "SQL Injection vs NoSQL Injection"
+ "promised": "CSRF vs XSS Attacks Deep Dive"
 }
