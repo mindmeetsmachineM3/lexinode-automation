@@ -403,17 +403,6 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "Large File Uploads: Direct-to-Storage with Presigned URLs",
-  "title": "Large File Uploads: Direct-to-Storage with Presigned URLs",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Contrast traditional server-buffered uploads with Presigned URL architecture, showing how authentication delegates direct client uploads to object storage—leading to what happens when a 4GB upload fails midway.",
-   "Walk through S3 Multipart Upload chunking, parallel part transfers with client checksum verification, and the final webhook-triggered completion handshake."
-  ],
-  "cat": "Backend and APIs",
-  "ts": 1797274893.2261026
- },
- "promised": ""
+ "pending": null,
+ "promised": "Idempotent Webhook Architecture"
 }
