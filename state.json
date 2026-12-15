@@ -401,8 +401,14 @@
    "cat": "Backend and APIs",
    "date": "2026-12-14",
    "parts": 2
+  },
+  {
+   "topic": "Idempotent Webhook Architecture",
+   "cat": "Promised in the last video",
+   "date": "2026-12-15",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Idempotent Webhook Architecture"
+ "promised": "Database Sharding Architecture"
 }
