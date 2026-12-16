@@ -413,8 +413,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-15",
    "parts": 1
+  },
+  {
+   "topic": "Consistent Hashing Deep Dive",
+   "cat": "Promised in the last video",
+   "date": "2026-12-16",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Consistent Hashing Deep Dive"
+ "promised": "Redis Sentinel vs Cluster Architecture"
 }
