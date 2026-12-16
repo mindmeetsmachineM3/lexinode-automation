@@ -431,8 +431,25 @@
    "cat": "Promised in the last video",
    "date": "2026-12-16",
    "parts": 1
+  },
+  {
+   "topic": "Eliminating Giant Switch Statements with Strategy Pattern",
+   "cat": "Coding tips and clean code",
+   "date": "2026-12-16",
+   "parts": 2
   }
  ],
- "pending": null,
- "promised": "Redis Cluster Architecture"
+ "pending": {
+  "topic": "Eliminating Giant Switch Statements with Strategy Pattern",
+  "title": "Eliminating Giant Switch Statements with Strategy Pattern",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Part 1: Diagramming the OCP violation in multi-branch pricing switches and defining clean strategy interfaces—but how do we register them dynamically?",
+   "Part 2: Wiring a zero-branching Strategy Map lookup in memory and making new business logic pluggable without editing existing files."
+  ],
+  "cat": "Coding tips and clean code",
+  "ts": 1797445297.488434
+ },
+ "promised": ""
 }
