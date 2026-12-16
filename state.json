@@ -419,8 +419,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-16",
    "parts": 1
+  },
+  {
+   "topic": "Redis Sentinel vs Cluster Architecture",
+   "cat": "Promised in the last video",
+   "date": "2026-12-16",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Redis Sentinel vs Cluster Architecture"
+ "promised": "Kafka vs RabbitMQ Architecture"
 }
