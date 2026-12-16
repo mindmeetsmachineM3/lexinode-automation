@@ -425,8 +425,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-16",
    "parts": 1
+  },
+  {
+   "topic": "Kafka vs RabbitMQ Architecture",
+   "cat": "Promised in the last video",
+   "date": "2026-12-16",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Kafka vs RabbitMQ Architecture"
+ "promised": "Redis Cluster Architecture"
 }
