@@ -439,17 +439,6 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "Eliminating Giant Switch Statements with Strategy Pattern",
-  "title": "Eliminating Giant Switch Statements with Strategy Pattern",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Part 1: Diagramming the OCP violation in multi-branch pricing switches and defining clean strategy interfaces—but how do we register them dynamically?",
-   "Part 2: Wiring a zero-branching Strategy Map lookup in memory and making new business logic pluggable without editing existing files."
-  ],
-  "cat": "Coding tips and clean code",
-  "ts": 1797445297.488434
- },
- "promised": ""
+ "pending": null,
+ "promised": "Factory Pattern vs Strategy Pattern"
 }
