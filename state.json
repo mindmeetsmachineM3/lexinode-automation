@@ -449,8 +449,25 @@
    "cat": "Promised in the last video",
    "date": "2026-12-17",
    "parts": 1
+  },
+  {
+   "topic": "LRU Cache Data Structure Design",
+   "cat": "DSA and problem solving",
+   "date": "2026-12-17",
+   "parts": 2
   }
  ],
- "pending": null,
- "promised": "Kafka vs RabbitMQ Architecture"
+ "pending": {
+  "topic": "LRU Cache Data Structure Design",
+  "title": "LRU Cache Data Structure Design",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Part 1: Why a basic Hash Map or Array fails O(1) eviction, and how combining a Hash Map with a Doubly Linked List solves it—watch Part 2 for the exact pointer updates!",
+   "Part 2: Step-by-step diagram showing how nodes move to the head on access and evict from the tail when capacity is reached."
+  ],
+  "cat": "DSA and problem solving",
+  "ts": 1797533112.1289768
+ },
+ "promised": ""
 }
