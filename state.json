@@ -437,8 +437,14 @@
    "cat": "Coding tips and clean code",
    "date": "2026-12-16",
    "parts": 2
+  },
+  {
+   "topic": "Factory Pattern vs Strategy Pattern",
+   "cat": "Promised in the last video",
+   "date": "2026-12-17",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Factory Pattern vs Strategy Pattern"
+ "promised": "Observer vs Pub-Sub Pattern"
 }
