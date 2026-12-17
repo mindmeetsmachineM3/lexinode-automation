@@ -443,8 +443,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-17",
    "parts": 1
+  },
+  {
+   "topic": "Observer vs Pub-Sub Pattern",
+   "cat": "Promised in the last video",
+   "date": "2026-12-17",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Observer vs Pub-Sub Pattern"
+ "promised": "Kafka vs RabbitMQ Architecture"
 }
