@@ -455,8 +455,14 @@
    "cat": "DSA and problem solving",
    "date": "2026-12-17",
    "parts": 2
+  },
+  {
+   "topic": "Trie Data Structure for Autocomplete",
+   "cat": "Promised in the last video",
+   "date": "2026-12-18",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Trie Data Structure for Autocomplete"
+ "promised": "B-Tree vs B+ Tree in Databases"
 }
