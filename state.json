@@ -481,17 +481,6 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "Saga Pattern: Choreography vs Orchestration",
-  "title": "Saga Pattern: Choreography vs Orchestration",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Explain Choreography-based Sagas using decentralized event queues, demonstrating how compensating transactions trigger on failure, hooked into why this gets messy beyond 3-4 services.",
-   "Show Orchestration-based Sagas using a central coordinator state machine, detailing how it tracks execution steps, avoids circular dependencies, and manages rollback states."
-  ],
-  "cat": "System design",
-  "ts": 1797687425.926391
- },
- "promised": ""
+ "pending": null,
+ "promised": "Distributed Lock with Redis"
 }
