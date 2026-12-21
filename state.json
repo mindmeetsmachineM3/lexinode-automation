@@ -499,17 +499,6 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "HNSW Vector Indexing",
-  "title": "HNSW Vector Indexing",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Why flat brute-force vector distance comparison fails at scale and how Hierarchical Navigable Small World graphs borrow the multi-layer skip-list concept; ending with how search jumps between layers without getting trapped in local minima.",
-   "Walking through top-down greedy search traversal across layers to find nearest neighbors, plus the production tradeoff between efSearch, M, and search recall."
-  ],
-  "cat": "AI and LLMs",
-  "ts": 1797789732.826462
- },
- "promised": ""
+ "pending": null,
+ "promised": "Product Quantization in Vector Search"
 }
