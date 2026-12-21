@@ -503,8 +503,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-21",
    "parts": 1
+  },
+  {
+   "topic": "HNSW Index in Vector Search",
+   "cat": "Promised in the last video",
+   "date": "2026-12-21",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "HNSW Index in Vector Search"
+ "promised": "Vector Quantization in Vector Search"
 }
