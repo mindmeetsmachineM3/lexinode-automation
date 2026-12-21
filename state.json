@@ -497,8 +497,14 @@
    "cat": "AI and LLMs",
    "date": "2026-12-20",
    "parts": 2
+  },
+  {
+   "topic": "Product Quantization in Vector Search",
+   "cat": "Promised in the last video",
+   "date": "2026-12-21",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Product Quantization in Vector Search"
+ "promised": "HNSW Index in Vector Search"
 }
