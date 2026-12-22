@@ -509,8 +509,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-21",
    "parts": 1
+  },
+  {
+   "topic": "Big-O notation with real examples",
+   "cat": "Built-in",
+   "date": "2026-12-22",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Vector Quantization in Vector Search"
+ "promised": "Space Complexity Made Simple"
 }
