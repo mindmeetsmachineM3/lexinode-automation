@@ -515,8 +515,14 @@
    "cat": "Built-in",
    "date": "2026-12-22",
    "parts": 1
+  },
+  {
+   "topic": "Space Complexity Made Simple",
+   "cat": "Promised in the last video",
+   "date": "2026-12-22",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Space Complexity Made Simple"
+ "promised": "Heap vs Stack Memory"
 }
