@@ -527,8 +527,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-23",
    "parts": 1
+  },
+  {
+   "topic": "Garbage Collection Mechanism",
+   "cat": "Promised in the last video",
+   "date": "2026-12-23",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Garbage Collection Mechanism"
+ "promised": "Thread Pools vs Virtual Threads"
 }
