@@ -539,8 +539,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-23",
    "parts": 1
+  },
+  {
+   "topic": "Database Connection Pool Tuning",
+   "cat": "Promised in the last video",
+   "date": "2026-12-24",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Database Connection Pool Tuning"
+ "promised": "Database Indexing B-Tree vs Hash"
 }
