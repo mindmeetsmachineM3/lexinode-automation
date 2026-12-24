@@ -551,8 +551,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-24",
    "parts": 1
+  },
+  {
+   "topic": "Database Connection Pooling",
+   "cat": "Promised in the last video",
+   "date": "2026-12-24",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Database Connection Pooling"
+ "promised": "Database Indexing and B-Trees"
 }
