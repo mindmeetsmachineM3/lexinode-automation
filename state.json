@@ -563,8 +563,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-25",
    "parts": 1
+  },
+  {
+   "topic": "Database Sharding vs Partitioning",
+   "cat": "Promised in the last video",
+   "date": "2026-12-25",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Database Sharding vs Partitioning"
+ "promised": "Database Indexing Strategies"
 }
