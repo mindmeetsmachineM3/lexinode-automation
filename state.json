@@ -557,8 +557,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-24",
    "parts": 1
+  },
+  {
+   "topic": "Database Indexing and B-Trees",
+   "cat": "Promised in the last video",
+   "date": "2026-12-25",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Database Indexing and B-Trees"
+ "promised": "Database Sharding vs Partitioning"
 }
