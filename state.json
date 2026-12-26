@@ -583,17 +583,6 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "Gitflow vs Trunk-Based Development",
-  "title": "Gitflow vs Trunk-Based Development",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Mapping out Gitflow's release/develop branch matrix and explaining why long-lived branches cause merge debt and slow down deployment cycles.",
-   "How Trunk-Based Development pairs short-lived feature branches with feature flags and fast CI checks to enable multiple safe production deploys per day."
-  ],
-  "cat": "Git and developer workflow",
-  "ts": 1798278911.115674
- },
- "promised": ""
+ "pending": null,
+ "promised": "System Design Load Balancing Deep Dive"
 }
