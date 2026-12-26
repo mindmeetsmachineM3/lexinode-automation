@@ -575,8 +575,25 @@
    "cat": "Promised in the last video",
    "date": "2026-12-25",
    "parts": 1
+  },
+  {
+   "topic": "Gitflow vs Trunk-Based Development",
+   "cat": "Git and developer workflow",
+   "date": "2026-12-26",
+   "parts": 2
   }
  ],
- "pending": null,
- "promised": "Database Partitioning Explained"
+ "pending": {
+  "topic": "Gitflow vs Trunk-Based Development",
+  "title": "Gitflow vs Trunk-Based Development",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Mapping out Gitflow's release/develop branch matrix and explaining why long-lived branches cause merge debt and slow down deployment cycles.",
+   "How Trunk-Based Development pairs short-lived feature branches with feature flags and fast CI checks to enable multiple safe production deploys per day."
+  ],
+  "cat": "Git and developer workflow",
+  "ts": 1798278911.115674
+ },
+ "promised": ""
 }
