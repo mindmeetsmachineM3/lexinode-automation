@@ -593,8 +593,14 @@
    "cat": "DevOps, cloud and Docker",
    "date": "2026-12-27",
    "parts": 2
+  },
+  {
+   "topic": "Kubernetes Pod Security Best Practices",
+   "cat": "Promised in the last video",
+   "date": "2026-12-27",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Kubernetes Pod Security Best Practices"
+ "promised": "Kubernetes Network Policies Explained"
 }
