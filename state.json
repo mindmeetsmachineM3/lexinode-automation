@@ -587,8 +587,25 @@
    "cat": "Promised in the last video",
    "date": "2026-12-26",
    "parts": 1
+  },
+  {
+   "topic": "CI/CD Security: Static Keys vs OIDC to Cloud IAM",
+   "cat": "DevOps, cloud and Docker",
+   "date": "2026-12-27",
+   "parts": 2
   }
  ],
- "pending": null,
- "promised": "Database Connection Pooling Deep Dive"
+ "pending": {
+  "topic": "CI/CD Security: Static Keys vs OIDC to Cloud IAM",
+  "title": "CI/CD Security: Static Keys vs OIDC to Cloud IAM",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Part 1: Diagram how leaked static cloud credentials in CI runners lead to account compromises, ending with the hook of how GitHub can authenticate without any stored secret password.",
+   "Part 2: Diagram the OIDC trust flow where GitHub issues a short-lived signed JWT token exchanged directly with AWS IAM for temporary STS credentials."
+  ],
+  "cat": "DevOps, cloud and Docker",
+  "ts": 1798366342.0948465
+ },
+ "promised": ""
 }
