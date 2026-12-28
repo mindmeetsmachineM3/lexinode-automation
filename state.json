@@ -599,8 +599,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-27",
    "parts": 1
+  },
+  {
+   "topic": "Kubernetes Network Policies Explained",
+   "cat": "Promised in the last video",
+   "date": "2026-12-28",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Kubernetes Network Policies Explained"
+ "promised": "Kubernetes Helm Charts Explained"
 }
