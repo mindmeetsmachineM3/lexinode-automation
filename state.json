@@ -605,8 +605,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-28",
    "parts": 1
+  },
+  {
+   "topic": "Kubernetes Helm Charts Explained",
+   "cat": "Promised in the last video",
+   "date": "2026-12-28",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Kubernetes Helm Charts Explained"
+ "promised": "Kubernetes Ingress Controller vs LoadBalancer"
 }
