@@ -641,8 +641,14 @@
    "cat": "Promised in the last video",
    "date": "2026-12-30",
    "parts": 1
+  },
+  {
+   "topic": "Kubernetes ClusterIP vs NodePort vs LoadBalancer",
+   "cat": "Promised in the last video",
+   "date": "2026-12-30",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Kubernetes ClusterIP vs NodePort vs LoadBalancer"
+ "promised": "Kubernetes Ingress Controller vs LoadBalancer"
 }
