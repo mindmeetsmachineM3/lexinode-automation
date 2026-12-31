@@ -655,17 +655,6 @@
    "parts": 2
   }
  ],
- "pending": {
-  "topic": "HTTP/1.1 vs HTTP/2 vs HTTP/3 (QUIC)",
-  "title": "HTTP/1.1 vs HTTP/2 vs HTTP/3 (QUIC)",
-  "n": 2,
-  "next": 2,
-  "outline": [
-   "Part 1: Illustrating HTTP/1.1 pipelining HoL blocking versus HTTP/2 binary frame multiplexing over a single TCP connection — but why does TCP packet loss still choke HTTP/2?",
-   "Part 2: Showing how HTTP/3 built on QUIC over UDP eliminates transport-layer HoL blocking and enables 0-RTT connection handshakes."
-  ],
-  "cat": "Computer science fundamentals (OS, networking)",
-  "ts": 1798662894.962454
- },
- "promised": ""
+ "pending": null,
+ "promised": "gRPC vs REST API Architecture"
 }
