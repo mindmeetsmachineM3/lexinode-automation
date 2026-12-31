@@ -653,8 +653,25 @@
    "cat": "Computer science fundamentals (OS, networking)",
    "date": "2026-12-30",
    "parts": 2
+  },
+  {
+   "topic": "Database Replication Lag and Read-After-Write Consistency",
+   "cat": "Databases and SQL",
+   "date": "2026-12-31",
+   "parts": 2
   }
  ],
- "pending": null,
- "promised": "gRPC vs REST API Architecture"
+ "pending": {
+  "topic": "Database Replication Lag and Read-After-Write Consistency",
+  "title": "Database Replication Lag and Read-After-Write Consistency",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Diagramming Primary-to-Replica binlog streaming and how asynchronous replication creates a lag window (Hook: What happens when a user updates their profile and immediately refreshes from a laggy replica?)",
+   "Explaining patterns to guarantee Read-After-Write consistency, such as routing user reads to Primary temporarily or using GTID tracking."
+  ],
+  "cat": "Databases and SQL",
+  "ts": 1798732015.6969054
+ },
+ "promised": ""
 }
