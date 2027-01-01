@@ -659,8 +659,25 @@
    "cat": "Databases and SQL",
    "date": "2026-12-31",
    "parts": 2
+  },
+  {
+   "topic": "Core Web Vitals: Diagnosing High INP",
+   "cat": "Frontend and web performance",
+   "date": "2027-01-01",
+   "parts": 2
   }
  ],
- "pending": null,
- "promised": "Database Connection Pooling"
+ "pending": {
+  "topic": "Core Web Vitals: Diagnosing High INP",
+  "title": "Core Web Vitals: Diagnosing High INP",
+  "n": 2,
+  "next": 2,
+  "outline": [
+   "Define LCP, CLS, and INP using visual layout metrics, highlighting why INP replaced FID, leading into main-thread blocking long tasks.",
+   "Demonstrate using Chrome DevTools Performance panel to find long tasks and break them up using yield strategies like scheduler.yield() or setTimeout."
+  ],
+  "cat": "Frontend and web performance",
+  "ts": 1798801284.960601
+ },
+ "promised": ""
 }
