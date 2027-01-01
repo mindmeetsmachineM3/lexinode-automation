@@ -665,8 +665,14 @@
    "cat": "Frontend and web performance",
    "date": "2027-01-01",
    "parts": 2
+  },
+  {
+   "topic": "Optimizing LCP with Image Preloading",
+   "cat": "Promised in the last video",
+   "date": "2027-01-01",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Optimizing LCP with Image Preloading"
+ "promised": "Optimizing Web Vitals with Font Display Swap"
 }
