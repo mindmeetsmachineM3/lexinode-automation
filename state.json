@@ -671,8 +671,14 @@
    "cat": "Promised in the last video",
    "date": "2027-01-01",
    "parts": 1
+  },
+  {
+   "topic": "Optimizing Web Vitals with Font Display Swap",
+   "cat": "Promised in the last video",
+   "date": "2027-01-02",
+   "parts": 1
   }
  ],
  "pending": null,
- "promised": "Optimizing Web Vitals with Font Display Swap"
+ "promised": "Critical Rendering Path Deep Dive"
 }
